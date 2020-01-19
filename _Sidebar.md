@@ -1,2 +1,2 @@
 Session Notes
->https://github.com/RigelOrionBeta/ChultCampaign/wiki/Session-%2301
+* [Session #01](https://github.com/RigelOrionBeta/ChultCampaign/wiki/Session-%2301)
