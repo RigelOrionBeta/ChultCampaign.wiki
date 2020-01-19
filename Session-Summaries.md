@@ -11,4 +11,4 @@
 * #011: []()
 * #012: []()
 * #013: [Stone Cold Gaze](https://github.com/RigelOrionBeta/ChultCampaign/wiki/Stone-Cold-Gaze)
-* #014: []()
+* #014: [The Sacrificed](https://github.com/RigelOrionBeta/ChultCampaign/wiki/The-Sacrificed)
